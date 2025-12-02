@@ -1,0 +1,115 @@
+body{
+    margin: 0;
+}
+
+h3{
+    font-family: Arial, Helvetica, sans-serif;
+    color: brown;
+}
+
+p{
+    font-family: Cambria, Cochin, Georgia, Times, sans-serif;
+}
+
+a.link{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: black;
+    transition: 0.2s;
+}
+
+
+#navbar {
+    background-color: lightgray;
+    padding: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    top: 0;
+}
+
+.logo {
+    height: 80px;
+}
+
+.link-nav {
+    list-style-type: none;
+    display: flex;
+    padding: 10px;
+    gap: 20px;
+}
+
+.main-blog {
+    display: flex;
+    justify-content: space-between;
+}
+
+.img {
+    width: 300px;
+}
+
+.container {
+    display: flex;
+    width: 60%;
+}
+
+.sidenotes {
+    background-color: rgb(188, 188, 63);
+    width: 25%;
+    height: 60%;
+    text-align: center;
+} 
+
+.torna-su{
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 70px;
+    z-index: 1000;
+    animation-name: torna-su;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+}
+
+a.link:hover{
+    border-bottom: 3px solid yellow;
+}
+
+@media screen and (max-width: 1150px){
+    .logo{
+        height: 40px;
+    }
+
+    .link-nav{
+        gap: 3px;
+    }
+    
+    .container{
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    .main-blog{
+        flex-direction: column;
+    }
+    .container{
+        width: auto;
+    }
+
+    .sidenotes{
+        width: auto;
+    }
+}
+
+@keyframes torna-su{
+    0%{
+        transform: translateY(0px);
+    }
+    100%{
+        transform: translateY(10px);
+    }
+    
+}
